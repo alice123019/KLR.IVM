@@ -1,1 +1,6 @@
-exportPattern("^[[:alpha:]]+")
+export(KLR)
+export(IVM)
+export(predict.KLR)
+export(predict.IVM)
+S3method(predict,KLR)
+S3method(predict,IVM)

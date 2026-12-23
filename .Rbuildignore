@@ -1,2 +1,7 @@
-^.*\.Rproj$
-^\.Rproj\.user$
+^.*[.]Rproj$
+^[.]Rproj[.]user$
+^[.]gitignore$
+^examples$
+^figures$
+^README[.]md$
+^NEWS[.]md$

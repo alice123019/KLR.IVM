@@ -1,10 +1,12 @@
 Package: KLR.IVM
 Type: Package
-Title: Kernal Logistic Regression (KLR) and Import Vector Machine (IVM)
-Version: 0.1.0
-Author: Ziwei Tian
-Maintainer: The package maintainer <ziweit@umich.edu>
-Description: Uisng Kernal Logistic Regression (KLR) or Import Vector Machine (IVM) for binary classification
-License: What license is it under?
+Title: Kernel Logistic Regression and Import Vector Machines
+Version: 0.2.0
+Authors@R: person("Ziwei", "Tian", email = "ziweit@umich.edu", role = c("aut", "cre"))
+Description: Fit binary classifiers using kernel logistic regression or
+    greedy import vector selection. Examine the selected training observations
+    and predict probabilities on new data. Intended for teaching and small
+    simulation studies.
+License: file LICENSE
 Encoding: UTF-8
-LazyData: true
+Imports: stats
